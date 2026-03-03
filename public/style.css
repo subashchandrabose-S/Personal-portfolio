@@ -1,6 +1,6 @@
 /* Full animated background */
 .bg-animated {
-  background: linear-gradient(-45deg, #0a0010, #1a0033, #0f001a, #2a004d);
+  background: linear-gradient(-45deg, #7a32a4, #230e21, #5d1177, #612096);
   background-size: 400% 400%;
   position: fixed;
   top: 0;
@@ -29,7 +29,7 @@
 .typing-cursor::after {
   content: '|';
   animation: blink 1s step-start infinite;
-  color: #a855f7;
+  color: #7f18de;
 }
 
 @keyframes blink {
@@ -55,7 +55,7 @@
   left: 0;
   width: 0;
   height: 2px;
-  background: linear-gradient(90deg, #a855f7, #ec4899);
+  background: linear-gradient(90deg, #872ddc, #d40b6f);
   transition: width 0.3s ease;
 }
 
