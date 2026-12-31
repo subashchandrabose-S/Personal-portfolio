@@ -14,7 +14,9 @@
   "dependencies": {
     "express": "^5.1.0"
   },
-  "devDependencies": {},
+  "devDependencies": {
+    "tailwindcss": "^3.4.19"
+  },
   "repository": {
     "type": "git",
     "url": "git+https://github.com/subashchandrabose-S/subash-port.git"

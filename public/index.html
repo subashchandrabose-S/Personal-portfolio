@@ -7,34 +7,14 @@
   <title>SubashChandra Bose S - Full Stack Developer</title>
   <meta name="description"
     content="Portfolio of Subash Chandra Bose S, a passionate full-stack developer specializing in modern web technologies.">
-  <!-- Tailwind CSS via CDN -->
-  <script src="https://cdn.tailwindcss.com"></script>
+  <!-- Compiled Tailwind CSS (Local - works offline & online) -->
+  <link rel="stylesheet" href="tailwind.css">
   <!-- Google Fonts -->
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;900&display=swap" rel="stylesheet">
   <!-- Main Styles -->
   <link rel="stylesheet" href="style.css">
   <!-- Email.js -->
   <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"></script>
-  <script>
-    tailwind.config = {
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'sans-serif'],
-          },
-          colors: {
-            gold: {
-              300: '#FDE047',
-              400: '#FBBF24',
-              500: '#F59E0B',
-              600: '#D97706',
-              700: '#B45309',
-            }
-          }
-        }
-      }
-    }
-  </script>
 </head>
 
 <body class="font-sans overflow-x-hidden relative bg-[#080808] text-white">
@@ -44,10 +24,11 @@
 
   <!-- Navigation -->
   <nav class="fixed top-0 left-0 right-0 z-50 bg-black/50 backdrop-blur-xl border-b border-amber-500/20">
+    <div id="scroll-progress"></div>
     <div class="max-w-6xl mx-auto px-6 py-4">
       <div class="flex items-center justify-between">
         <a href="#"
-          class="text-xl font-bold bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text">
+          class="text-lg sm:text-xl font-bold bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text">
           Subash Chandra Bose S
         </a>
 
@@ -85,11 +66,11 @@
   </nav>
 
   <!-- Hero/Introduction Section -->
-  <section id="home" class="min-h-screen flex items-center justify-center px-6 pt-20">
+  <section id="home" class="relative min-h-screen flex items-center justify-center px-6 pt-20 pb-24">
     <div class="max-w-4xl mx-auto text-center">
 
       <!-- Profile Card with Image and Social Links -->
-      <div class="relative inline-block mb-8 reveal">
+      <div class="relative inline-block mb-8 reveal from-right hero-float">
         <!-- Card Container -->
         <div class="bg-[#1A1A1A]/40 backdrop-blur-xl border border-amber-500/30 rounded-3xl p-6 shadow-2xl">
           <!-- Profile Image -->
@@ -122,13 +103,13 @@
         </div>
 
         <!-- Decorative glow -->
-        <div class="absolute -inset-4 bg-gradient-to-r from-[#F59E0B]/20 to-[#D97706]/20 rounded-3xl blur-2xl -z-10">
+        <div class="absolute -inset-4 bg-gradient-to-r from-[#F59E0B]/20 to-[#D97706]/20 rounded-3xl blur-2xl -z-10 aura-pulse">
         </div>
       </div>
 
       <!-- Name with Typing Effect -->
-      <div class="reveal">
-        <h1 class="text-4xl md:text-6xl font-extrabold mb-4 leading-tight">
+      <div class="reveal from-right">
+        <h1 class="text-3xl xs:text-4xl sm:text-5xl md:text-6xl font-extrabold mb-4 leading-tight">
           Hi, I'm <br class="md:hidden" /><span id="typing-text"
             class="typing-cursor inline-block whitespace-nowrap bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text"></span>
         </h1>
@@ -147,15 +128,15 @@
         </p>
       </div>
 
-      <!-- CTA Buttons -->
-      <div class="flex flex-wrap justify-center gap-4 mb-12 reveal">
-        <a href="#projects" class="btn-primary text-lg px-8 py-3">
-          View My Work →
-        </a>
-        <a href="#contact" class="btn-secondary text-lg px-8 py-3">
-          Get In Touch
-        </a>
-      </div>
+       <!-- CTA Buttons -->
+       <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-12 max-w-xs sm:max-w-none mx-auto w-full reveal">
+         <a href="#projects" class="btn-primary text-lg px-8 py-3 w-full sm:w-auto justify-center">
+           View My Work →
+         </a>
+         <a href="#contact" class="btn-secondary text-lg px-8 py-3 w-full sm:w-auto justify-center">
+           Get In Touch
+         </a>
+       </div>
 
       <!-- Scroll Indicator -->
       <div class="absolute bottom-10 left-1/2 transform -translate-x-1/2 animate-bounce">
@@ -180,8 +161,8 @@
 
       <div class="grid lg:grid-cols-3 gap-12 items-start">
 
-        <!-- Left Column - Bio & Details -->
-        <div class="lg:col-span-2 space-y-8">
+<!-- Left Column - Bio & Details -->
+         <div class="lg:col-span-2 space-y-8">
 
           <!-- Bio -->
           <div class="reveal">
@@ -199,7 +180,7 @@
           </div>
 
           <!-- Core Technologies -->
-          <div class="reveal">
+          <div class="reveal from-right">
             <h3 class="text-lg font-semibold text-[#F59E0B] mb-4">Core Technologies</h3>
             <div class="flex flex-wrap gap-3">
               <span class="tech-tag">React.js</span>
@@ -214,8 +195,8 @@
             </div>
           </div>
 
-          <!-- Two Column Grid -->
-          <div class="grid md:grid-cols-2 gap-6">
+           <!-- Two Column Grid -->
+           <div class="grid md:grid-cols-2 gap-6">
 
             <!-- Education -->
             <div class="info-card reveal">
@@ -240,7 +221,7 @@
             </div>
 
             <!-- Achievements -->
-            <div class="info-card reveal">
+            <div class="info-card reveal from-right">
               <h3 class="text-lg font-semibold text-[#F59E0B] mb-4">🏆 Achievements</h3>
               <ul class="space-y-3 text-gray-400">
                 <li class="flex items-start gap-2">
@@ -258,12 +239,12 @@
               </ul>
             </div>
 
-          </div>
+           </div>
 
         </div>
 
         <!-- Right Column - Status Badge -->
-        <div class="lg:col-span-1 reveal">
+        <div class="lg:col-span-1 reveal from-right">
           <div class="sticky top-32">
             <!-- Available for Hire Badge -->
             <div class="text-center">
@@ -283,7 +264,7 @@
   <!-- Featured Projects Section -->
   <section id="projects" class="py-20 px-6 bg-gradient-to-b from-transparent via-[#F59E0B]/5 to-transparent">
     <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-16 reveal">
+      <div class="text-center mb-16 reveal from-right">
         <h2 class="text-4xl font-bold mb-4 bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text">
           Featured Projects
         </h2>
@@ -295,7 +276,6 @@
 
       <!-- Project Cards -->
       <div class="space-y-12">
-
         <!-- Project 1: Nursery Ecommerce -->
         <div class="project-card reveal">
           <div class="p-8">
@@ -308,11 +288,11 @@
               inventory updates.
             </p>
 
-            <div class="flex flex-wrap gap-4 mb-8">
-              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary">
+            <div class="flex flex-col sm:flex-row gap-4 mb-8 w-full max-w-xs sm:max-w-none">
+              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary w-full sm:w-auto justify-center text-center">
                 View Repository →
               </a>
-              <a href="https://nursery-ecommerce.vercel.app/" target="_blank" class="btn-primary">
+              <a href="https://nursery-ecommerce.vercel.app/" target="_blank" class="btn-primary w-full sm:w-auto justify-center text-center">
                 Live Demo →
               </a>
             </div>
@@ -360,7 +340,7 @@
         </div>
 
         <!-- Project 2: JStore Grocery Store -->
-        <div class="project-card project-card-gold reveal">
+        <div class="project-card project-card-gold reveal from-right">
           <div class="p-8">
             <div class="flex items-center justify-between flex-wrap gap-2 mb-2">
               <h3 class="text-2xl font-bold text-white">JStore</h3>
@@ -375,11 +355,11 @@
               A modern, full-stack online grocery shopping and supermarket platform crafted with an elegant, professional golden color theme. Built to streamline grocery purchases with categorized essentials, real-time inventory synchronization, secure Firebase authentication, and automated email notifications for order status and receipts.
             </p>
 
-            <div class="flex flex-wrap gap-4 mb-8">
-              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary">
+            <div class="flex flex-col sm:flex-row gap-4 mb-8 w-full max-w-xs sm:max-w-none">
+              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary w-full sm:w-auto justify-center text-center">
                 View Repository →
               </a>
-              <a href="https://jstore-ivory.vercel.app/" target="_blank" class="btn-primary">
+              <a href="https://jstore-ivory.vercel.app/" target="_blank" class="btn-primary w-full sm:w-auto justify-center text-center">
                 Live Demo →
               </a>
             </div>
@@ -430,11 +410,11 @@
               for productivity enthusiasts who value simplicity and efficiency.
             </p>
 
-            <div class="flex flex-wrap gap-4 mb-8">
-              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary">
+            <div class="flex flex-col sm:flex-row gap-4 mb-8 w-full max-w-xs sm:max-w-none">
+              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary w-full sm:w-auto justify-center text-center">
                 View Repository →
               </a>
-              <a href="#" class="btn-primary">
+              <a href="#" class="btn-primary w-full sm:w-auto justify-center text-center">
                 Live Demo →
               </a>
             </div>
@@ -464,7 +444,7 @@
         </div>
 
         <!-- Project 4: Department Symposium -->
-        <div class="project-card reveal">
+        <div class="project-card reveal from-right">
           <div class="p-8">
             <h3 class="text-2xl font-bold text-white mb-2">Department Symposium Website</h3>
             <p class="text-[#FBBF24] font-medium mb-4">Event Management Platform</p>
@@ -474,11 +454,11 @@
               management, and real-time updates. Designed to handle large-scale event coordination efficiently.
             </p>
 
-            <div class="flex flex-wrap gap-4 mb-8">
-              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary">
+            <div class="flex flex-col sm:flex-row gap-4 mb-8 w-full max-w-xs sm:max-w-none">
+              <a href="https://github.com/subashchandrabose-S" target="_blank" class="btn-secondary w-full sm:w-auto justify-center text-center">
                 View Repository →
               </a>
-              <a href="https://spark-25.vercel.app/" target="_blank" class="btn-primary">
+              <a href="https://spark-25.vercel.app/" target="_blank" class="btn-primary w-full sm:w-auto justify-center text-center">
                 Live Demo →
               </a>
             </div>
@@ -524,59 +504,59 @@
   <!-- Technology Stack Section -->
   <section id="stack" class="py-20 px-6">
     <div class="max-w-6xl mx-auto">
-      <div class="text-center mb-16 reveal">
+      <div class="text-center mb-16 reveal from-right">
         <h2 class="text-4xl font-bold mb-4 bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text">
           Technology Stack
         </h2>
         <p class="text-gray-400">Technologies I use to bring ideas to life</p>
       </div>
 
-      <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6 reveal">
-        <div class="tech-item">
-          <div class="tech-icon">🌐</div>
-          <p class="tech-name">HTML5</p>
-        </div>
-        <div class="tech-item">
-          <div class="tech-icon">🎨</div>
-          <p class="tech-name">CSS3</p>
-        </div>
-        <div class="tech-item">
-          <div class="tech-icon">⚡</div>
-          <p class="tech-name">JavaScript</p>
-        </div>
-        <div class="tech-item">
-          <div class="tech-icon">⚛️</div>
-          <p class="tech-name">React.js</p>
-        </div>
+       <div class="grid grid-cols-2 md:grid-cols-4 lg:grid-cols-6 gap-6">
+         <div class="tech-item reveal">
+           <div class="tech-icon">🌐</div>
+           <p class="tech-name">HTML5</p>
+         </div>
+         <div class="tech-item reveal from-right">
+           <div class="tech-icon">🎨</div>
+           <p class="tech-name">CSS3</p>
+         </div>
+         <div class="tech-item reveal">
+           <div class="tech-icon">⚡</div>
+           <p class="tech-name">JavaScript</p>
+         </div>
+         <div class="tech-item reveal from-right">
+           <div class="tech-icon">⚛️</div>
+           <p class="tech-name">React.js</p>
+         </div>
         <div class="tech-item">
           <div class="tech-icon">💚</div>
           <p class="tech-name">Vue.js</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal">
           <div class="tech-icon">🎐</div>
           <p class="tech-name">Tailwind</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal from-right">
           <div class="tech-icon">🟢</div>
           <p class="tech-name">Node.js</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal">
           <div class="tech-icon">🚂</div>
           <p class="tech-name">Express.js</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal from-right">
           <div class="tech-icon">🔥</div>
           <p class="tech-name">Firebase</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal">
           <div class="tech-icon">🐍</div>
           <p class="tech-name">Python</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal from-right">
           <div class="tech-icon">🗃️</div>
           <p class="tech-name">SQL</p>
         </div>
-        <div class="tech-item">
+        <div class="tech-item reveal">
           <div class="tech-icon">🍃</div>
           <p class="tech-name">MongoDB</p>
         </div>
@@ -594,9 +574,9 @@
         <p class="text-gray-400">Professional certifications and credentials that validate my expertise</p>
       </div>
 
-      <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6 reveal">
+       <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-6">
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal">
           <h3 class="text-xl font-semibold text-white mb-3">Full Stack Web Development</h3>
           <p class="text-gray-400 text-sm mb-4">Online Course Platform • 2024</p>
           <div>
@@ -609,7 +589,7 @@
           </div>
         </div>
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal from-right">
           <h3 class="text-xl font-semibold text-white mb-3">JavaScript Advanced Concepts</h3>
           <p class="text-gray-400 text-sm mb-4">Certification Authority • 2024</p>
           <div>
@@ -622,7 +602,7 @@
           </div>
         </div>
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal">
           <h3 class="text-xl font-semibold text-white mb-3">React.js Fundamentals</h3>
           <p class="text-gray-400 text-sm mb-4">Tech Academy • 2023</p>
           <div>
@@ -635,7 +615,7 @@
           </div>
         </div>
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal from-right">
           <h3 class="text-xl font-semibold text-white mb-3">Node.js Backend Development</h3>
           <p class="text-gray-400 text-sm mb-4">Developer Institute • 2023</p>
           <div>
@@ -648,7 +628,7 @@
           </div>
         </div>
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal">
           <h3 class="text-xl font-semibold text-white mb-3">Database Management</h3>
           <p class="text-gray-400 text-sm mb-4">Database Academy • 2023</p>
           <div>
@@ -661,7 +641,7 @@
           </div>
         </div>
 
-        <div class="cert-card-new">
+        <div class="cert-card-new reveal from-right">
           <h3 class="text-xl font-semibold text-white mb-3">Modern Web Design</h3>
           <p class="text-gray-400 text-sm mb-4">Design School • 2022</p>
           <div>
@@ -674,14 +654,14 @@
           </div>
         </div>
 
-      </div>
-    </div>
-  </section>
+       </div>
+     </div>
+   </section>
 
   <!-- Contact Section -->
   <section id="contact" class="py-20 px-6">
     <div class="max-w-4xl mx-auto">
-      <div class="text-center mb-16 reveal">
+      <div class="text-center mb-16 reveal from-right">
         <h2 class="text-4xl font-bold mb-4 bg-gradient-to-r from-[#FDE047] via-[#F59E0B] to-[#D97706] text-transparent bg-clip-text">
           Let's Work Together
         </h2>
@@ -691,20 +671,20 @@
         </p>
       </div>
 
-      <!-- Quick Actions -->
-      <div class="flex flex-wrap justify-center gap-4 mb-12 reveal">
-        <a href="mailto:subashchandrabosesv@gmail.com" class="btn-primary text-lg px-8 py-4">
-          📧 Send Email
-        </a>
-        <a href="#" class="btn-secondary text-lg px-8 py-4">
-          📄 Download Resume
-        </a>
-      </div>
+       <!-- Quick Actions -->
+       <div class="flex flex-col sm:flex-row justify-center items-center gap-4 mb-12 max-w-xs sm:max-w-none mx-auto w-full reveal">
+         <a href="mailto:subashchandrabosesv@gmail.com" class="btn-primary text-lg px-8 py-4 w-full sm:w-auto justify-center text-center">
+           📧 Send Email
+         </a>
+         <a href="#" class="btn-secondary text-lg px-8 py-4 w-full sm:w-auto justify-center text-center">
+           📄 Download Resume
+         </a>
+       </div>
 
-      <!-- Or use contact form -->
-      <div class="text-center mb-8 reveal">
-        <p class="text-gray-500">Or use the contact form below</p>
-      </div>
+       <!-- Or use contact form -->
+       <div class="text-center mb-8 reveal from-right">
+         <p class="text-gray-500">Or use the contact form below</p>
+       </div>
 
       <!-- Contact Form with Let's Connect -->
       <div class="contact-card reveal">
@@ -713,7 +693,7 @@
           <h3 class="text-xl font-semibold text-[#F59E0B] mb-4 flex items-center gap-2">
             <span>📧</span> Let's Connect
           </h3>
-          <div class="flex flex-wrap gap-4">
+          <div class="flex flex-wrap justify-center md:justify-start gap-4">
             <a href="mailto:subashchandrabosesv@gmail.com"
               class="flex items-center gap-2 px-4 py-2 bg-[#1A1A1A]/40 border border-[#1A1A1A] rounded-xl text-gray-300 hover:text-[#FBBF24] hover:border-[#F59E0B]/50 hover:bg-[#F59E0B]/10 transition-all duration-300">
               <span>📩</span> subashchandrabosesv@gmail.com
@@ -737,40 +717,40 @@
           </div>
         </div>
 
-        <!-- Contact Form -->
-        <form class="contact-form" id="contact-form">
-          <div class="grid md:grid-cols-2 gap-6 mb-6">
-            <div>
-              <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
-              <input type="text" id="name" name="name" required placeholder="Your Name" />
-            </div>
-            <div>
-              <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
-              <input type="email" id="email" name="email" required placeholder="your.email@example.com" />
-            </div>
-          </div>
+         <!-- Contact Form -->
+         <form class="contact-form" id="contact-form">
+           <div class="grid md:grid-cols-2 gap-6 mb-6">
+             <div>
+               <label for="name" class="block text-sm font-medium text-gray-300 mb-2">Name</label>
+               <input type="text" id="name" name="name" required placeholder="Your Name" />
+             </div>
+             <div>
+               <label for="email" class="block text-sm font-medium text-gray-300 mb-2">Email</label>
+               <input type="email" id="email" name="email" required placeholder="your.email@example.com" />
+             </div>
+           </div>
 
-          <div class="mb-6">
-            <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
-            <input type="text" id="subject" name="subject" required placeholder="What's this about?" />
-          </div>
+           <div class="mb-6">
+             <label for="subject" class="block text-sm font-medium text-gray-300 mb-2">Subject</label>
+             <input type="text" id="subject" name="subject" required placeholder="What's this about?" />
+           </div>
 
-          <div class="mb-6">
-            <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
-            <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
-          </div>
+           <div class="mb-6">
+             <label for="message" class="block text-sm font-medium text-gray-300 mb-2">Message</label>
+             <textarea id="message" name="message" rows="5" required placeholder="Your message here..."></textarea>
+           </div>
 
-          <div class="text-center">
-            <button type="submit" id="submit-btn" class="btn-primary px-8 py-3">
-              <span id="btn-text">Send Message</span>
-            </button>
-          </div>
+           <div class="text-center">
+             <button type="submit" id="submit-btn" class="btn-primary px-8 py-3">
+               <span id="btn-text">Send Message</span>
+             </button>
+           </div>
 
-          <div id="form-message" class="hidden"></div>
-        </form>
-      </div>
-    </div>
-  </section>
+           <div id="form-message" class="hidden"></div>
+         </form>
+       </div>
+     </div>
+   </section>
 
   <!-- Footer -->
   <footer class="py-8 text-center border-t border-amber-500/20">
@@ -814,8 +794,13 @@
       });
     });
 
-    // Scroll Reveal Animation
+    // Scroll Reveal Animation with Stagger
     const revealElements = document.querySelectorAll('.reveal');
+
+    // Add staggered delays to grid items (tech stack & certifications)
+    document.querySelectorAll('#stack .tech-item.reveal, #certifications .cert-card-new.reveal').forEach((el, index) => {
+      el.style.transitionDelay = `${(index % 6) * 80}ms`;
+    });
 
     const revealObserver = new IntersectionObserver((entries) => {
       entries.forEach(entry => {
@@ -823,15 +808,31 @@
           entry.target.classList.add('active');
         }
       });
-    }, { threshold: 0.1 });
+    }, { threshold: 0.05, rootMargin: '0px 0px -20px 0px' });
 
     revealElements.forEach(el => revealObserver.observe(el));
 
-    // Active nav link on scroll
+    // Immediately reveal hero elements on load
+    window.addEventListener('DOMContentLoaded', () => {
+      document.querySelectorAll('#home .reveal').forEach((el, idx) => {
+        setTimeout(() => el.classList.add('active'), 100 + idx * 120);
+      });
+    });
+
+    // Active nav link & Scroll Progress Bar
     const sections = document.querySelectorAll('section[id]');
     const navLinks = document.querySelectorAll('.nav-link');
+    const scrollProgress = document.getElementById('scroll-progress');
 
     window.addEventListener('scroll', () => {
+      // Update scroll progress bar
+      if (scrollProgress) {
+        const scrollTop = window.scrollY;
+        const docHeight = document.documentElement.scrollHeight - window.innerHeight;
+        const progress = docHeight > 0 ? (scrollTop / docHeight) * 100 : 0;
+        scrollProgress.style.width = `${progress}%`;
+      }
+
       let current = '';
       sections.forEach(section => {
         const sectionTop = section.offsetTop;
